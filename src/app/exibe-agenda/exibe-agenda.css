@@ -1,0 +1,58 @@
+/* Centraliza o título */
+h1 {
+  text-align: center;
+  color: #333;
+  font-family: Arial, sans-serif;
+}
+
+/* Estiliza o formulário */
+form {
+  max-width: 300px;
+  margin: 0 auto;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fdf8f3; /* bege clarinho */
+}
+
+form input, form select, form button {
+  width: 100%;
+  padding: 6px;
+  margin: 6px 0;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+form button {
+  background-color: #d2b48c; /* bege */
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #c2a476; /* bege mais escuro no hover */
+}
+
+/* Estiliza a tabela */
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+table th {
+  background-color: #d2b48c; /* bege */
+  color: white;
+}
+
+table tr:nth-child(even) {
+  background-color: #fdf8f3; /* bege clarinho */
+}

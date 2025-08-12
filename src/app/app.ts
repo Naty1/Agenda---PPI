@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
+import { ExibeAgenda } from "./exibe-agenda/exibe-agenda";
 
 @Component({
   selector: 'app-root',
-  templateUrl: './app.html',
   standalone: false,
+  templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {

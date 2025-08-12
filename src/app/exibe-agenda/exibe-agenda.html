@@ -1,1 +1,30 @@
-<p>exibe-agenda works!</p>
+<h1>Agenda</h1>
+
+<form>
+  <input type="text" placeholder="Nome" #nm><br>
+  <input type="text" placeholder="Telefone" #tel><br>
+  <input type="email" placeholder="Email" #em><br>
+  <input type="date" #an><br>
+  <select #ti>
+    <option *ngFor="let op of opcoesContato" [value]="op">{{ op }}</option>
+  </select><br>
+  
+  <button type="button" (click)="adicionar(nm.value, tel.value, em.value, an.value, ti.value)">
+    Adicionar
+  </button>
+</form>
+
+<hr>
+
+<table>
+  <tr>
+    <th>Nome</th><th>Telefone</th><th>Email</th><th>Aniversário</th><th>Tipo</th>
+  </tr>
+  <tr *ngFor="let c of contatos">
+    <td>{{ c.getNome() }}</td>
+    <td>{{ c.getTelefone() }}</td>
+    <td>{{ c.getEmail() }}</td>
+    <td>{{ c.getAniversario() | date:'dd/MM/yyyy' }}</td>
+    <td>{{ c.getTipo() }}</td>
+  </tr>
+</table>
